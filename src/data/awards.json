@@ -1,0 +1,37 @@
+[
+  {
+    "id": 4,
+    "paperId": 656,
+    "awardType": "IAPR Best Paper Award",
+    "awardeeName": "Raj Bahadur Singh (LNMIT Jaipur), Aloke Datta (LNMIT Jaipur)",
+    "paperTitle": "Hyperspectral Imaging based Bloodstain Classification in Forensic Analysis using Spectral-Spatial Transformer"
+  },
+  {
+    "id": 5,
+    "paperId": 310,
+    "awardType": "IAPR Best Student Paper Award",
+    "awardeeName": "Pushpendra Bais (MNNIT Allahabad), Anuja Dixit (MNNIT Allahabad), Rahul Dixit (SVNIT Surat)",
+    "paperTitle": "SpliceRecover: A Unified Deep Learning Framework for Comprehensive Detection, Localization, and Restoration of Image Splicing Forgeries"
+  },
+  {
+    "id": 1,
+    "paperId": 769,
+    "awardType": "CVIP 2025 Best Paper Award",
+    "awardeeName": "Khushi Shah (DA-IICT Gandhinagar), Nakshi Shah (DA-IICT Gandhinagar), Shruti Bhilare (DA-IICT Gandhinagar), Srimanta Mandal (DA-IICT Gandhinagar)",
+    "paperTitle": "Spatial-Spectral Convolutional Learning for Robust Fingerprint Liveness Detection"
+  },
+  {
+    "id": 2,
+    "paperId": 876,
+    "awardType": "CVIP 2025 Best Student Paper Award",
+    "awardeeName": "Sukanya Das (IIT Kharagpur), Debasis Samanta (IIT Kharagpur), Monalisa Sarma (IIT Kharagpur)",
+    "paperTitle": "Statistically Validated Adaptive Hybrid Framework for Static Sign Language Recognition across Diverse Datasets"
+  },
+  {
+    "id": 3,
+    "paperId": 666,
+    "awardType": "CVIP 2025 Best Poster Award",
+    "awardeeName": "Rakesh Kumar Sanodiya (IIITDM JABALPUR), Sriman Narayana (IIITDM JABALPUR), Viswanath PV (IIIT Sri City)",
+    "paperTitle": "PADTAN++: A Temporal Attention-Based Multi-Phase Framework for Echocardiographic Segmentation"
+  }
+]

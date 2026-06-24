@@ -1,0 +1,47 @@
+[
+  {
+    "phase": "Paper Submission Starts",
+    "date": "February 25, 2025",
+    "status": "--"
+  },
+  {
+    "phase": "First Round - Paper Submission Deadline",
+    "date": "May 05, 2025",
+    "status": "Closed"
+  },
+  {
+    "phase": "Notification of Paper Acceptance (Round-1)",
+    "date": "June 15, 2025",
+    "status": "Completed"
+  },
+  {
+    "phase": "Camera Ready Submission Deadline (Round-1)",
+    "date": "August 15, 2025",
+    "status": "Closed"
+  },
+  {
+    "phase": "Second Round - Paper Submission Deadline",
+    "date": "August 25, 2025",
+    "status": "Closed"
+  },
+  {
+    "phase": "Notification of Paper Acceptance (Round-2)",
+    "date": "October 14, 2025",
+    "status": "Completed"
+  },
+  {
+    "phase": "Early Bird Registration Deadline (Round-2)",
+    "date": "November 06, 2025",
+    "status": "Completed"
+  },
+  {
+    "phase": "Camera Ready Submission Deadline (Round-2)",
+    "date": "November 08, 2025",
+    "status": "Completed"
+  },
+  {
+    "phase": "Conference Dates",
+    "date": "December 10-13, 2025",
+    "status": "Completed"
+  }
+]
