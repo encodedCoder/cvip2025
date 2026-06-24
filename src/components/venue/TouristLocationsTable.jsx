@@ -638,7 +638,7 @@ const TouristLocationsTable = () => {
                   ) : (
                     <div className="relative">
                       <img
-                        src={`/cvip2025/${selectedLocation.images[currentImageIndex]}`}
+                        src={`/${selectedLocation.images[currentImageIndex]}`}
                         alt={`${selectedLocation.name} - Image ${
                           currentImageIndex + 1
                         }`}

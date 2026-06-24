@@ -456,7 +456,7 @@ const Registrations = () => {
               Camera-ready paper submission details can be found at the link
               below: <br />
               <a
-                href="/cvip2025/submissions/camera-ready-submissions"
+                href="/submissions/camera-ready-submissions"
                 className="text-blue-600 underline"
                 target="_self"
                 rel="noopener noreferrer"

@@ -36,7 +36,7 @@ const TouristPlacesNearby = lazy(() =>
 
 const App = () => {
   return (
-    <Router basename="/cvip2025">
+    <Router>
       <div className="antialiased min-h-screen flex flex-col overflow-hidden">
         <Header />
         <main className="flex-grow">

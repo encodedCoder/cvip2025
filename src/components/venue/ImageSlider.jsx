@@ -48,7 +48,7 @@ const ImageSlider = () => {
               className="overflow-hidden rounded-lg shadow-md"
             >
               <img
-                src={"/cvip2025"+image}
+                src={image}
                 alt={`Institute ${index + 1}`}
                 loading = "lazy"
                 className="w-full h-64 object-cover"

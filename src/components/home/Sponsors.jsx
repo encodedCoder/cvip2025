@@ -5,62 +5,62 @@ const TechnicalSponsors = () => {
   const sponsors = [
     {
       name: "IIT Ropar",
-      image: "/cvip2025/sponsors/iit-ropar.jpg",
+      image: "/sponsors/iit-ropar.jpg",
       url: "https://www.iitrpr.ac.in/",
     },
     {
       name: "IAPR",
-      image: "/cvip2025/sponsors/iapr-50.png",
+      image: "/sponsors/iapr-50.png",
       url: "https://iapr.org/",
     },
     {
       name: "Springer",
-      image: "/cvip2025/sponsors/springer.webp",
+      image: "/sponsors/springer.webp",
       url: "https://www.springer.com/",
     },
     {
       name: "CCIS",
-      image: "/cvip2025/sponsors/ccis.png",
+      image: "/sponsors/ccis.png",
       url: "https://www.springer.com/series/7899",
     },
     {
       name: "TIH IIT Jodhpur",
-      image: "/cvip2025/sponsors/tih-logo.png",
+      image: "/sponsors/tih-logo.png",
       url: "https://ihub-drishti.ai/",
     },
     {
       name: "Armatura",
-      image: "/cvip2025/sponsors/armatura_logo_3_color.png",
+      image: "/sponsors/armatura_logo_3_color.png",
       url: "https://armatura.us/",
     },
     {
       name: "Netweb Technologies",
-      image: "/cvip2025/sponsors/netweb-tech.png",
+      image: "/sponsors/netweb-tech.png",
       url: "https://netwebindia.com/",
     },
     {
       name: "IDEMIA Public Security",
-      image: "/cvip2025/sponsors/idemia.png",
+      image: "/sponsors/idemia.png",
       url: "https://www.idemia.com/business/idemia-public-security",
     },
     {
       name: "ANRF",
-      image: "/cvip2025/sponsors/anrf-logo.png",
+      image: "/sponsors/anrf-logo.png",
       url: "https://www.anrfonline.in/ANRF/HomePage",
     },
     {
       name: "MEITY",
-      image: "/cvip2025/sponsors/meity.png",
+      image: "/sponsors/meity.png",
       url: "https://meity.gov.in/",
     },
     {
       name: "MathWorks MATLAB",
-      image: "/cvip2025/sponsors/mathworks-logo.png",
+      image: "/sponsors/mathworks-logo.png",
       url: "https://www.mathworks.com/",
     },
     {
       name: "Fore Solutions",
-      image: "/cvip2025/sponsors/fore.png",
+      image: "/sponsors/fore.png",
       url: "https://foresolutions.in/",
     },
   ];

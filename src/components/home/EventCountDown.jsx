@@ -32,7 +32,7 @@ const EventCountDown = ({ eventStartDate, eventEndDate }) => {
         <h2 className="text-4xl font-bold mb-4">Venue</h2>
         <a
           className="text-xl mb-6 text-blue-600 hover:underline"
-          href="/cvip2025/venue&travel/conference-venue"
+          href="/venue&travel/conference-venue"
         >
           📍IIT Ropar, Punjab, India
         </a>

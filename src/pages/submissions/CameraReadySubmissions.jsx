@@ -89,7 +89,7 @@ const CameraReadySubmissions = () => {
             <ol className="mb-5 font-medium text-blue-600 space-y-2">
               <li>
                 <a
-                  href="/cvip2025/registrations"
+                  href="/registrations"
                   className="hover:text-blue-800 hover:underline"
                 >
                   Registration webpage
@@ -480,7 +480,7 @@ const CameraReadySubmissions = () => {
             <p className="mb-3 text-gray-700 text-center">
               Complete the Registration Payment as mentioned in the{" "}
               <a
-                href="/cvip2025/registrations"
+                href="/registrations"
                 className="text-blue-600 hover:text-blue-800 underline"
                 target="_self"
                 rel="noopener noreferrer"

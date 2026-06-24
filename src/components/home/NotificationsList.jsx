@@ -78,7 +78,7 @@ const NotificationsList = () => {
           <>
             We are deeply honored to host{" "}
             <a
-              href="/cvip2025/key-notes#anil-k-jain"
+              href="/key-notes#anil-k-jain"
               className="text-blue-500 underline font-bold"
             >
               Prof. Anil K. Jain
@@ -95,7 +95,7 @@ const NotificationsList = () => {
           <>
             <div className="flex items-center gap-2">
               <img
-                src="/cvip2025/co-organizer/tih-logo.png"
+                src="/co-organizer/tih-logo.png"
                 alt="TIH-iHub Dristi Logo"
                 className="h-10 w-auto"
               />

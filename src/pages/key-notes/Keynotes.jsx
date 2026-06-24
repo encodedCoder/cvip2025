@@ -157,7 +157,7 @@ const Keynotes = () => {
             <div className="flex flex-col md:flex-row border-b border-gray-200">
               <div className="w-full md:w-1/6 p-4 bg-amber-50 flex items-center justify-center border-r border-gray-200">
                 <img
-                  src={`/cvip2025${speakers[0].image}`}
+                  src={`${speakers[0].image}`}
                   alt={speakers[0].name}
                   className="w-full max-w-[200px] object-cover border border-gray-300"
                 />

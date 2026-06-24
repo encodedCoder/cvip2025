@@ -19,7 +19,7 @@ const HomePage = () => {
         <link
           rel="icon"
           type="image/svg+xml"
-          href="/cvip2025/cvip2025-logo.png"
+          href="/cvip2025-logo.png"
         />
         <meta
           name="description"

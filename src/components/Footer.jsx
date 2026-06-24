@@ -16,7 +16,7 @@ const Footer = () => {
           <div className="flex flex-col md:flex-row items-center justify-center mb-2 md:mb-0">
             <div className="mr-4">
               <img
-                src="/cvip2025/iitropar-logo.jpg"
+                src="/iitropar-logo.jpg"
                 alt="College Logo"
                 width="64"
                 height="64"
